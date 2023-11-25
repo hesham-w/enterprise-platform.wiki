@@ -40,6 +40,8 @@ graph TD
   subgraph CustomerAgent
     B[Agent Web Portal]
   end
+
+```mermaid
 %% Containers Diagram
 
 graph TD
