@@ -42,6 +42,7 @@ subgraph Section B
 end
 
 C --> D
+```mermaid
 graph TD
 
 subgraph Section A
