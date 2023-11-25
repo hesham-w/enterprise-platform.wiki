@@ -31,10 +31,14 @@ This architectural design delineates the roles and responsibilities of each stak
 
 ```mermaid
 graph TD
-  subgraph Customer
-    A[Customer Web Portal]
-  end
 
-  subgraph CustomerAgent
-    B[Agent Web Portal]
-  end
+subgraph Section A
+    A1 --> A2
+    A2 --> A3
+end
+
+subgraph Section B
+    B1 --> B2
+end
+
+C --> D
