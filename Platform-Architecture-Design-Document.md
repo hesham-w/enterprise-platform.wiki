@@ -30,15 +30,21 @@ Deliver Documents: Manages the secure delivery of documents to customers.
 This architectural design delineates the roles and responsibilities of each stakeholder, contributing to a comprehensive understanding of the enterprise platform's functionality and interaction points. As this document resides in the "enterprise-platform" repository, it serves as a vital reference for architects and developers involved in the ongoing evolution and maintenance of the platform.
 
 ```mermaid
+```mermaid
+%% Context Diagram
+
 graph TD
+  subgraph Customer
+    A[Customer Web Portal]
+  end
 
-subgraph Section A
-    A1 --> A2
-    A2 --> A3
-end
+  subgraph CustomerAgent
+    B[Agent Web Portal]
+  end
 
-subgraph Section B
-    B1 --> B2
-end
+  subgraph Custodian
+    C[Custodian Portal]
+  end
 
-C --> D
+  A -->|Interacts with| B
+  B -->|Interacts with| C
