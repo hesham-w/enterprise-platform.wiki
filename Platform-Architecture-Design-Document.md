@@ -40,6 +40,28 @@ graph TD
   subgraph CustomerAgent
     B[Agent Web Portal]
   end
+%% Containers Diagram
+
+graph TD
+  subgraph Customer
+    A[Customer Web Portal]
+  end
+
+  subgraph CustomerAgent
+    B[Agent Web Portal]
+  end
+
+  subgraph Custodian
+    C[Custodian Portal]
+  end
+
+  subgraph Platform
+    D[APIs and Services]
+  end
+
+  A -->|Sends Requests to| D
+  B -->|Interacts with| D
+  C -->|Interacts with| D
 
   subgraph Custodian
     C[Custodian Portal]
