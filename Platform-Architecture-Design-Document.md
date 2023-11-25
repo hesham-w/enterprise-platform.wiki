@@ -46,3 +46,61 @@ graph TD
 
   A -->|Interacts with| B
   B -->|Interacts with| C
+%% Containers Diagram
+graph TD
+  subgraph Customer
+    A[Customer Web Portal]
+  end
+
+  subgraph CustomerAgent
+    B[Agent Web Portal]
+  end
+
+  subgraph Custodian
+    C[Custodian Portal]
+  end
+
+  subgraph Platform
+    D[APIs and Services]
+  end
+
+  A -->|Sends Requests to| D
+  B -->|Interacts with| D
+  C -->|Interacts with| D
+%% Components Diagram
+graph TD
+  subgraph Customer
+    A[Customer Web Portal]
+  end
+
+  subgraph CustomerAgent
+    B[Agent Web Portal]
+  end
+
+  subgraph Custodian
+    C[Custodian Portal]
+  end
+
+  subgraph Platform
+    D[Order Management]
+    E[Document Management]
+    F[Communication Services]
+  end
+
+  A -->|Initiates| D
+  A -->|Views Status and History| D
+  A -->|Views Documents| E
+
+  B -->|Manages Work Items| D
+  B -->|Logs Calls and Notes| F
+  B -->|Views and Publishes Documents| E
+
+  C -->|Receives Notifications| F
+  C -->|Manages Document Delivery| E
+%% Code Diagram (Not detailed in this example)
+graph TD
+  subgraph Platform
+    A[Order Management Code]
+    B[Document Management Code]
+    C[Communication Services Code]
+  end
