@@ -42,3 +42,15 @@ subgraph Section B
 end
 
 C --> D
+graph TD
+
+subgraph Section A
+    A1 --> A2
+    A2 --> A3
+end
+
+subgraph Section B
+    B1 --> B2
+end
+
+C --> D
