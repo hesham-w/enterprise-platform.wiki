@@ -31,7 +31,6 @@ This architectural design delineates the roles and responsibilities of each stak
 
 ```mermaid
 %% Context Diagram
-
 graph TD
   subgraph Customer
     A[Customer Web Portal]
