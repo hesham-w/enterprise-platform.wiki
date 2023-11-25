@@ -46,6 +46,7 @@ graph TD
 
   A -->|Interacts with| B
   B -->|Interacts with| C
+```mermaid
 %% Containers Diagram
 graph TD
   subgraph Customer
@@ -68,6 +69,7 @@ graph TD
   B -->|Interacts with| D
   C -->|Interacts with| D
 %% Components Diagram
+```mermaid
 graph TD
   subgraph Customer
     A[Customer Web Portal]
@@ -98,6 +100,7 @@ graph TD
   C -->|Receives Notifications| F
   C -->|Manages Document Delivery| E
 %% Code Diagram (Not detailed in this example)
+```mermaid
 graph TD
   subgraph Platform
     A[Order Management Code]
